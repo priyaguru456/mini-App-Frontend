@@ -1,12 +1,38 @@
-# React + Vite
+Mini App
+📌 Overview
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Mini App is a lightweight web application built using React and Vite. The project demonstrates basic frontend development concepts such as component-based architecture, state management, and responsive UI design. It is designed as a simple application to practice and showcase React development skills.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+⚡ Fast development with Vite
 
-## Expanding the ESLint configuration
+🧩 Reusable React Components
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+📱 Responsive Design
+
+🎯 Simple and user-friendly interface
+
+🔄 Dynamic UI updates using React state
+
+🛠 Tech Stack
+
+Frontend: React.js
+
+Build Tool: Vite
+
+Language: JavaScript (ES6+)
+
+Styling: CSS / Bootstrap / Tailwind (depending on what you used)
+
+💡 Future Improvements
+
+Add more features and components
+
+Improve UI design
+
+Integrate API data
+
+👨‍💻 Author
+
+Developed by Priya Guru
